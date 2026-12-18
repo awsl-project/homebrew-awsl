@@ -1,16 +1,16 @@
 cask "maxx" do
-  version "0.15.191"
+  version "0.15.192"
 
   name "maxx"
   desc "maxx"
   on_intel do
     url "https://github.com/awsl-project/maxx/releases/download/v#{version}/maxx-macOS-amd64.dmg"
-    sha256 "0fdec85677a948d9f9d33d8353f635e7f43d76c0f9c1444ce7c9ebe6a88594a9"
+    sha256 "1401a19ef01f3abaf4215502aadfd0e5a9e7b90566fea8bdffb8a4a41e1b442c"
   end
 
   on_arm do
     url "https://github.com/awsl-project/maxx/releases/download/v#{version}/maxx-macOS-arm64.dmg"
-    sha256 "b01c193eea88a71dc4cfc8c2043f1307e011705abe3e0a21690e33ce451f7414"
+    sha256 "4773c2b4863f79b419b37b2147449f8ecd53a190e139e17e0742a37a984f943e"
   end
 
   homepage "https://github.com/awsl-project/maxx"
